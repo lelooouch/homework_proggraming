@@ -1,0 +1,12 @@
+ru\urfu\student\project\exception\MeasurementException.class
+ru\urfu\student\project\model\Person.class
+ru\urfu\student\project\exception\InvalidDataException.class
+ru\urfu\student\project\service\BodySurfaceService.class
+ru\urfu\student\project\app\Main.class
+ru\urfu\student\project\app\Main$1.class
+ru\urfu\student\project\model\ForMan.class
+ru\urfu\student\project\model\Gender.class
+ru\urfu\student\project\model\Measurement.class
+ru\urfu\student\project\storage\MeasurementCsvRepository.class
+ru\urfu\student\project\app\ConsoleInput.class
+ru\urfu\student\project\model\ForWoman.class
